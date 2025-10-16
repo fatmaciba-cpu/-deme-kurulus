@@ -1,0 +1,178 @@
+.yonetim {
+    color: var(--text-color);
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+
+.my-cards1 {
+    width: 350px;
+    height: 300px;
+}
+
+.cards2-style {
+    background-color: var(--card-color);
+    border-radius: 35px;
+    color: var(--text-color);
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.cards2-style:hover {
+    background-color: var(--cards-color);
+    transform: translateY(-5px);
+}
+
+.icon-oval1 {
+    width: 80px;
+    height: 80px;
+    background-color: var(--alt-color);
+    border-radius: 50%;
+    margin-bottom: 40px;
+    font-size: 35px;
+    color: var(--text-color);
+}
+
+.cardsh {
+    font-weight: 700;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.cardsp {
+    color: var(--alt-color);
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+@media (max-width: 1200px) {
+    .my-cards1 {
+        width: 320px;
+        height: 280px;
+    }
+
+    .cardsh {
+        font-size: 26px;
+    }
+
+    .cardsp {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 992px) {
+    .yonetim {
+        font-size: 2.2rem;
+    }
+
+    .my-cards1 {
+        width: 280px;
+        height: 250px;
+    }
+
+    .cardsh {
+        font-size: 22px;
+    }
+
+    .cardsp {
+        font-size: 15px;
+    }
+
+    .icon-oval1 {
+        width: 70px;
+        height: 70px;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .yonetim {
+        font-size: 2rem;
+    }
+
+    .card-topla,
+    .card-topla1 {
+        gap: 25px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .my-cards1 {
+        width: 300px;
+        height: 220px;
+    }
+
+    .cardsh {
+        font-size: 20px;
+    }
+
+    .cardsp {
+        font-size: 14px;
+    }
+
+    .icon-oval1 {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 20px;
+    }
+
+    .cards2-style {
+        border-radius: 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    .yonetim {
+        font-size: 1.8rem;
+    }
+
+    .my-cards1 {
+        width: 280px;
+        height: 200px;
+    }
+
+    .cardsh {
+        font-size: 18px;
+    }
+
+    .cardsp {
+        font-size: 13px;
+    }
+
+    .icon-oval1 {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 15px;
+    }
+
+    .cards2-style {
+        border-radius: 20px;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 400px) {
+    .yonetim {
+        font-size: 1.6rem;
+    }
+
+    .my-cards1 {
+        width: 250px;
+        height: 180px;
+    }
+
+    .cardsh {
+        font-size: 16px;
+    }
+
+    .cardsp {
+        font-size: 12px;
+    }
+
+    .icon-oval1 {
+        width: 45px;
+        height: 45px;
+        margin-bottom: 12px;
+    }
+}

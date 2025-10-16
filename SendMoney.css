@@ -1,0 +1,162 @@
+.fatura-h {
+    color: var(--text-color);
+    border: 2px solid var(--renk-ver);
+    border-radius: 20px;
+    padding: 20px 40px;
+}
+
+.fatura-h:hover {
+    background-color: var(--renk-ver);
+    color: var(--bg-color);
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.fatura-p {
+    color: var(--text-color);
+    border-right: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+    padding: 2px 12px;
+}
+
+.parac-p {
+    color: var(--text-color);
+    border-left: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+    padding: 2px 12px;
+}
+
+.parac-h {
+    color: var(--text-color);
+    border: 2px solid var(--renk-ver);
+    border-radius: 20px;
+    padding: 20px 40px;
+}
+
+.parac-h:hover {
+    background-color: var(--renk-ver);
+    color: var(--bg-color);
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+
+.parag-p {
+    color: var(--text-color);
+    border-right: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+    padding: 2px 12px;
+}
+
+.parag-h {
+    color: var(--text-color);
+    border: 2px solid var(--renk-ver);
+    border-radius: 20px;
+    padding: 20px 40px;
+}
+
+.parag-h:hover {
+    background-color: var(--renk-ver);
+    color: var(--bg-color);
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.paray-p {
+    color: var(--text-color);
+    border-left: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+    padding: 2px 12px;
+}
+
+.paray-h {
+    color: var(--text-color);
+    border: 2px solid var(--renk-ver);
+    border-radius: 20px;
+    padding: 20px 40px;
+}
+
+.paray-h:hover {
+    background-color: var(--renk-ver);
+    color: var(--bg-color);
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.ucret {
+    font-weight: 800;
+    color: var(--text-color);
+    font-size: 45px;
+}
+
+.ucret-container {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/*  satırlar bura */
+.ucret-row {
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.ucret-row:hover {
+    transform: translateX(5px);
+}
+
+.ucret-baslik {
+    background-color: var(--renk-ver);
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 16px;
+    min-height: 60px;
+    flex: 0 0 40%;
+}
+
+.ucret-icerik {
+    background-color: var(--card-color);
+    color: var(--text-color);
+    font-size: 16px;
+    min-height: 60px;
+    flex: 1;
+}
+
+.limit {
+    font-weight: 800;
+    color: var(--text-color);
+    font-size: 45px;
+}
+
+.limit-container {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/*  satırlar bura */
+.limit-row {
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.limit-row:hover {
+    transform: translateX(5px);
+}
+
+.limit-baslik {
+    background-color: var(--renk-ver);
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 16px;
+    min-height: 60px;
+    flex: 0 0 40%;
+}
+
+.limit-icerik {
+    background-color: var(--card-color);
+    color: var(--text-color);
+    font-size: 16px;
+    min-height: 60px;
+    flex: 1;
+}

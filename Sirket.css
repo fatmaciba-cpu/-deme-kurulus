@@ -1,0 +1,110 @@
+.sirket {
+    font-weight: 800;
+    color: var(--text-color);
+    font-size: 45px;
+}
+
+.sirket-container {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--boreder-color);
+}
+
+/*  satırlar bura */
+.sirket-row {
+    width: 100%;
+    border-bottom: 1px solid var(--boreder-color);
+    transition: all 0.3s ease;
+}
+
+.sirket-row:hover {
+    transform: translateX(5px);
+}
+
+.sirket-baslik {
+    background-color: var(--renk-ver);
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 16px;
+    min-height: 60px;
+    border-right: 2px solid var(--boreder-color);
+    flex: 0 0 40%;
+}
+
+.sirket-icerik {
+    background-color: var(--card-color);
+    color: var(--text-color);
+    font-size: 16px;
+    min-height: 60px;
+    flex: 1;
+}
+
+@media (max-width: 992px) {
+    .sirket {
+        font-size: 45px;
+    }
+
+    .sirket-baslik {
+        flex: 0 0 35%;
+        font-size: 14px;
+    }
+
+    .sirket-icerik {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .sirket {
+        font-size: 40px;
+    }
+
+    .sirket-baslik,
+    .sirket-icerik {
+        flex: 1 1 100%;
+        border-right: none;
+        min-height: 50px;
+    }
+
+    .sirket-baslik {
+        border-bottom: 2px solid var(--accent-color);
+        font-weight: 700;
+    }
+
+    .sirket-row {
+        border-radius: 8px;
+        margin-bottom: 10px;
+        border: 1px solid var(--accent-color);
+    }
+
+    .sirket-row:hover {
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 576px) {
+    .sirket {
+        font-size: 36px;
+    }
+
+    .sirket-baslik,
+    .sirket-icerik {
+        font-size: 14px;
+        padding: 12px 15px !important;
+        min-height: 45px;
+    }
+}
+
+@media (max-width: 400px) {
+    .sirket {
+        font-size: 32px;
+    }
+
+    .sirket-baslik,
+    .sirket-icerik {
+        font-size: 12px;
+        padding: 10px 12px !important;
+        min-height: 40px;
+    }
+}

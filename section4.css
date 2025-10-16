@@ -1,0 +1,31 @@
+.kart2 {
+    width: 700px;
+    height: 650px;
+}
+
+.part-right {
+    color: var(--text-color);
+}
+
+.part1-right {
+    color: var(--alt-color);
+}
+
+.oval {
+    width: 40px;
+    height: 40px;
+    background-color: var(--renk-ver);
+    border-radius: 50%;
+    margin-bottom: 40px;
+    color: var(--text-color);
+}
+
+.ovals {
+    font-size: 25px;
+}
+
+.oval-part {
+    font-size: 20px;
+    color: var(--text-color);
+    font-weight: bold;
+}

@@ -1,0 +1,12 @@
+.yorum-part {
+    color: var(--text-color);
+    font-family: "Poppinis", sans-serif;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.yorum-alt {
+    color: var(--alt-color);
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+}

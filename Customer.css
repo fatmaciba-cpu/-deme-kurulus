@@ -1,0 +1,152 @@
+.bizc-h1 {
+    color: var(--text-color);
+    font-weight: 800;
+    border: 1px solid var(--renk-ver);
+    padding: 10px 10px;
+    position: relative;
+    text-align: center;
+}
+
+.bizp {
+    color: var(--text-color);
+    border-bottom: 1px solid var(--renk-ver);
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.join-form-container {
+    background-color: transparent;
+    border-radius: 15px;
+    padding: 40px 30px;
+    margin: 30px 0;
+    border: 2px solid var(--renk-ver);
+    width: 100%;
+}
+
+.form-label {
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.form-control::placeholder {
+    color: var(--alt-color);
+    opacity: 0.7;
+}
+
+.form-check-group {
+    margin-top: 20px;
+}
+
+.form-check-label {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.4;
+    opacity: 0.9;
+}
+
+.btns1,
+.btns2 {
+    background-color: var(--renk-ver);
+    border-radius: 10px;
+    border: none;
+    color: var(--cards-color);
+    font-weight: 600;
+}
+
+.btns1:hover,
+.btns2:hover {
+    background-color: var(--cards-color);
+    color: var(--text-color);
+    transition: all 0.6s ease;
+    cursor: pointer;
+}
+
+.cardC1,
+.cardC2 {
+    border-radius: 16px;
+    width: 200px;
+    height: 200px;
+    transition: transform 0.3s ease;
+}
+
+.cardC1:hover,
+.cardC2:hover {
+    transform: translateY(-5px);
+}
+
+.cardC1 {
+    background: var(--cards-color);
+}
+
+.cardC2 {
+    background: var(--renk-ver);
+}
+
+.icon1 {
+    font-size: 48px;
+    color: var(--renk-ver);
+}
+
+.icon2 {
+    font-size: 48px;
+    color: var(--cards-color);
+}
+
+.iconp1 {
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.footer-cizgi {
+    border-top: 1px solid var(--alt-color);
+    width: 100%;
+}
+
+.footer-copy {
+    text-align: center;
+    color: var(--alt-color);
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+@media (max-width: 992px) {
+
+    .cardC1,
+    .cardC2 {
+        width: 48%;
+        height: 180px;
+    }
+
+    .icon1,
+    .icon2 {
+        font-size: 40px;
+    }
+
+    .iconp1 {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .cardC1,
+    .cardC2 {
+        width: 100%;
+        /* tek sütun olacak */
+        height: 150px;
+        margin: 10px 0;
+        /* üst alt boşluk kısmı */
+    }
+
+    .icon1,
+    .icon2 {
+        font-size: 32px;
+    }
+
+    .iconp1 {
+        font-size: 12px;
+    }
+}

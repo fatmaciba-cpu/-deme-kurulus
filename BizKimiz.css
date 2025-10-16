@@ -1,0 +1,164 @@
+.my-cards {
+    width: 90vw;
+    max-width: 1800px;
+    min-width: 320px;
+    min-height: 400px;
+    padding: 60px 50px;
+    background-color: var(--cards-color);
+    border-radius: 25px;
+    margin: 0 auto;
+    position: relative;
+    color: var(--text-color);
+    box-sizing: border-box;
+}
+
+.card-icon {
+    position: absolute;
+    top: -28px;
+    left: -5px;
+    font-size: clamp(40px, 5vw, 90px);
+    /*bunlar width ve height yerine gecerek boyutlandırma kolaylığı sağlıyor*/
+    color: var(--icons-color);
+}
+
+.card1-icon {
+    position: absolute;
+    bottom: -25px;
+    right: -5px;
+    font-size: clamp(40px, 5vw, 90px);
+    /*bunlar width ve height yerine gecerek boyutlandırma kolaylığı sağlıyor*/
+    color: var(--icons-color);
+}
+
+.cards-h h1 {
+    font-size: clamp(24px, 3vw, 50px);
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.cards-p {
+    font-size: clamp(14px, 4vw, 20px);
+    color: var(--alt-color);
+    max-width: 1200px;
+    line-height: 1.6;
+    margin: 0 auto;
+}
+
+.card-icons {
+    font-size: clamp(0px, 3vw, 70px);
+    color: var(--icons-color);
+}
+
+.card-icons:hover {
+    color: var(--renk-ver);
+    cursor: pointer;
+}
+
+@media (max-width: 1200px) {
+    .my-cards {
+        padding: 50px 40px;
+        min-height: 400px;
+    }
+
+    .cards-h h1 {
+        margin-bottom: 15px;
+    }
+
+    .card-icon {
+        top: -8px;
+        left: 0px;
+    }
+
+    .card1-icon {
+        bottom: -8px;
+        right: 0px;
+    }
+
+    .card-icons {
+        font-size: 40px;
+    }
+
+}
+
+@media (max-width: 992px) {
+    .my-cards {
+        padding: 40px 30px;
+        min-height: 350px;
+    }
+
+    .card-icon {
+        top: -8px;
+        left: 0px;
+    }
+
+    .card1-icon {
+        bottom: -8px;
+        right: 0px;
+    }
+
+    .card-icons {
+        font-size: 40px;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .my-cards {
+        padding: 30px 20px;
+        min-height: 300px;
+        border-radius: 20px;
+    }
+
+    .card-icon {
+        top: -8px;
+        left: 0px;
+        font-size: clamp(35px, 8vw, 50px);
+    }
+
+    .card1-icon {
+        bottom: -8px;
+        right: 0px;
+        font-size: clamp(35px, 8vw, 50px);
+    }
+
+    .cards-h h1 {
+        margin-bottom: 12px;
+    }
+
+    .cards-p {
+        line-height: 1.5;
+    }
+
+    .card-icons {
+        font-size: 40px;
+    }
+
+}
+
+@media (max-width: 576px) {
+    .my-cards {
+        padding: 25px 15px;
+        min-height: 250px;
+        border-radius: 15px;
+        width: 95vw;
+    }
+
+    .card-icon {
+        top: -8px;
+        left: 0px;
+    }
+
+    .card1-icon {
+        bottom: -8px;
+        right: 0px;
+    }
+
+    .card-icons {
+        font-size: 40px;
+    }
+
+    .cards-h h1 {
+        line-height: 1.3;
+    }
+}

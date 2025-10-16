@@ -1,0 +1,27 @@
+:root {
+    --bg-color: #000000;
+    --text-color: #ffffff;
+    --accent-color: #00B7FF;
+    /*renk tutması için*/
+    --button-hover: #2b3033;
+    --alt-color: #8e8e8e;
+    --card-color: #1b1b1b;
+    --renk-ver: #0059a6;
+    --cards-color: #002065;
+    --star-color: #F79F1B;
+    --icons-color: #04ba8a;
+    --border-color: #004258;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--white)
+}
+
+link {
+    color: var(--text-color);
+}
+
+link:hover {
+    color: var(--link-hover);
+}

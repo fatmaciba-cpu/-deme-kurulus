@@ -1,0 +1,33 @@
+.section2-wrapper {
+    width: 100%;
+    overflow: hidden;
+    background: transparent;
+}
+
+.section2-container {
+    max-width: 1200px;
+}
+
+.slide-item {
+    min-height: 200px;
+}
+
+.logo-space {
+    font-weight: bold;
+    color: var(--text-color);
+    letter-spacing: 2px;
+    /*harfler arası boşluk*/
+    font-size: clamp(1.2rem, 5vw, 3rem);
+    margin: 0;
+    white-space: nowrap;
+    /* alt satıra geçmesini engeller */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(20px, 5vw, 100px);
+    /* responsive boşluk */
+}
+
+.logo-space span {
+    display: inline-block;
+}
